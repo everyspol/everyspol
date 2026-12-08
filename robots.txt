@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://everyspol.github.io/sitemap.xml
